@@ -1,0 +1,14 @@
+{
+  "sessionState": {
+    "intent": {
+      "name": "BookHotel",
+      "slots": {
+        "GuestName": {"value": {"interpretedValue": "Arun"}},
+        "RoomType": {"value": {"interpretedValue": "Duplex"}},
+        "CheckInDate": {"value": {"interpretedValue": "2026-10-20"}},
+        "Nights": {"value": {"interpretedValue": "3"}},
+        "Guests": {"value": {"interpretedValue": "2"}}
+      }
+    }
+  }
+}
